@@ -1,0 +1,454 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="EOTHRMSDB" Class="DataClassesDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="WebSettings" ConnectionString="Data Source=172.16.0.31;Initial Catalog=EOTHRMSDB;Persist Security Info=True;User ID=sa" SettingsObjectName="System.Configuration.ConfigurationManager.ConnectionStrings" SettingsPropertyName="EOTHRMSDBConnectionString" Provider="System.Data.SqlClient" />
+  <Table Name="dbo.EOT_Sheet_Monthly_View" Member="EOT_Sheet_Monthly_Views">
+    <Type Name="EOT_Sheet_Monthly_View">
+      <Column Name="DisplayEmployeeCode" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="EmployeeCode" Type="System.String" DbType="VarChar(20) NOT NULL" CanBeNull="false" />
+      <Column Name="EmployeeName" Type="System.String" DbType="VarChar(8000)" CanBeNull="true" />
+      <Column Name="PunchCardNo" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="Department" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="[Section Info]" Member="Section_Info" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="M" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Y" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="[1]" Member="_1" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[2]" Member="_2" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[3]" Member="_3" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[4]" Member="_4" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[5]" Member="_5" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[6]" Member="_6" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[7]" Member="_7" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[8]" Member="_8" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[9]" Member="_9" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[10]" Member="_10" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[11]" Member="_11" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[12]" Member="_12" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[13]" Member="_13" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[14]" Member="_14" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[15]" Member="_15" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[16]" Member="_16" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[17]" Member="_17" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[18]" Member="_18" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[19]" Member="_19" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[20]" Member="_20" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[21]" Member="_21" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[22]" Member="_22" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[23]" Member="_23" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[24]" Member="_24" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[25]" Member="_25" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[26]" Member="_26" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[27]" Member="_27" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[28]" Member="_28" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[29]" Member="_29" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[30]" Member="_30" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="[31]" Member="_31" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+      <Column Name="Total_H" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Total_M" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.UserPermission_Tab" Member="UserPermission_Tabs">
+    <Type Name="UserPermission_Tab">
+      <Column Name="SL" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="ID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="FormName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Persission" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Association Name="UserLogin_Tab_UserPermission_Tab" Member="UserLogin_Tab" ThisKey="ID" OtherKey="ID" Type="UserLogin_Tab" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.UserLogin_Tab" Member="UserLogin_Tabs">
+    <Type Name="UserLogin_Tab">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="UserName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Password" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Date" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LoginStatus" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Association Name="UserLogin_Tab_UserPermission_Tab" Member="UserPermission_Tabs" ThisKey="ID" OtherKey="ID" Type="UserPermission_Tab" />
+    </Type>
+  </Table>
+  <Table Name="dbo.EOT_Summary_Dept_View" Member="EOT_Summary_Dept_Views">
+    <Type Name="EOT_Summary_Dept_View">
+      <Column Name="Department" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="P_Month" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="P_Year" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Total_OT_Minute" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.EOT_BudgetMonthly_Tab" Member="EOT_BudgetMonthly_Tabs">
+    <Type Name="EOT_BudgetMonthly_Tab">
+      <Column Name="DSL" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Department" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="MonthName" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="EOT_Minute" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="EntryDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Remarks" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="P_Month" Type="System.Int32" DbType="Int" IsDbGenerated="true" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="P_Year" Type="System.Int32" DbType="Int" IsDbGenerated="true" CanBeNull="true" UpdateCheck="Never" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Lock_Transaction_Tab" Member="Lock_Transaction_Tabs">
+    <Type Name="Lock_Transaction_Tab">
+      <Column Name="LSL" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="MonthName" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LockStatus" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="LockedBy" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="LockedDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.EmployeeShieftHistory_Tab" Member="EmployeeShieftHistory_Tabs">
+    <Type Name="EmployeeShieftHistory_Tab">
+      <Column Name="EmpSSL" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="ShieftID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="EmployeeCode" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="InsertDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="UserName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Job_Card_View" Member="Job_Card_Views">
+    <Type Name="Job_Card_View">
+      <Column Name="EmployeeCode" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="DisplayEmployeeCode" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="EmployeeName" Type="System.String" DbType="VarChar(8000)" CanBeNull="true" />
+      <Column Name="Designation" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Department" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="DOM" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="InTime" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="OutTime" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="OTHour" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="OTMinute" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="InTimeBuf" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="OutTimeBuf" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="OTHourBuf" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="OTMinuteBuf" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="PunchDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="InsertType" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="PunchCardNo" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="[Section Info]" Member="Section_Info" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Total_Meal" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="MealOfMonth" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="BreakHour" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="Unit" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="UnitID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.OT_Summary_Date_View" Member="OT_Summary_Date_Views">
+    <Type Name="OT_Summary_Date_View">
+      <Column Name="Department" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="PunchDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Total_OTMinute" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="OTHour" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="OTMinute" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="MonthName" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="UnitID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.EOT_SummarySection_FreezeView" Member="EOT_SummarySection_FreezeViews">
+    <Type Name="EOT_SummarySection_FreezeView">
+      <Column Name="Department" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Section_Info" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Total_OTHourBuf" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="OTMinuteBuf" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Basic" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Y" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="M" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TotalMeal" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TotalAmount" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="BreakAmt" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="PayableWithoutMeal" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="PayableAmount" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="UnitID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Shieft_Setup_Pending_View" Member="Shieft_Setup_Pending_Views">
+    <Type Name="Shieft_Setup_Pending_View">
+      <Column Name="DisplayEmployeeCode" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="EmployeeCode" Type="System.String" DbType="VarChar(20) NOT NULL" CanBeNull="false" />
+      <Column Name="EmployeeName" Type="System.String" DbType="VarChar(8000)" CanBeNull="true" />
+      <Column Name="Department" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Section_Info" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="ShieftName" Type="System.String" DbType="VarChar(1) NOT NULL" CanBeNull="false" />
+      <Column Name="SStartTime" Type="System.String" DbType="VarChar(1) NOT NULL" CanBeNull="false" />
+      <Column Name="SEndTime" Type="System.String" DbType="VarChar(1) NOT NULL" CanBeNull="false" />
+      <Column Name="PunchCardNo" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="Status" Type="System.String" DbType="VarChar(1) NOT NULL" CanBeNull="false" />
+      <Column Name="UnitID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.EmployeeShieftDefine_Tab" Member="EmployeeShieftDefine_Tabs">
+    <Type Name="EmployeeShieftDefine_Tab">
+      <Column Name="EmpShieftSL" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="ShieftID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="EmployeeCode" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="PunchCardNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="InsertDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="UserName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Line_Info" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.EmployeePIMS_Salary_Deltex_View" Member="EmployeePIMS_Salary_Deltex_Views">
+    <Type Name="EmployeePIMS_Salary_Deltex_View">
+      <Column Name="Unit" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="EmployeeCode" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="PunchCardNo" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="DisplayEmployeeCode" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="EmployeeName" Type="System.String" DbType="VarChar(8000)" CanBeNull="true" />
+      <Column Name="Designation" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="DOJ" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="[Section Info]" Member="Section_Info" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Department" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="EmployeeStatus" Type="System.String" DbType="VarChar(15)" CanBeNull="true" />
+      <Column Name="Gender" Type="System.String" DbType="VarChar(10)" CanBeNull="true" />
+      <Column Name="LocalName" Type="System.String" DbType="VarChar(250)" CanBeNull="true" />
+      <Column Name="DOB" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="DesignationLOCAL" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="UnitLOCAL" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="UnitDES" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="DepartmentLOCAL" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="BloodGroup" Type="System.String" DbType="VarChar(10)" CanBeNull="true" />
+      <Column Name="[Section InfoLOCAL]" Member="Section_InfoLOCAL" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="[Grade Info]" Member="Grade_Info" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="[Staff Category]" Member="Staff_Category" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="EmployeeState" Type="System.String" DbType="VarChar(15)" CanBeNull="true" />
+      <Column Name="[Staff CategoryLOCAL]" Member="Staff_CategoryLOCAL" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="BankID" Type="System.String" DbType="VarChar(100)" CanBeNull="true" />
+      <Column Name="BankAccNo" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="BranchName" Type="System.String" DbType="VarChar(30)" CanBeNull="true" />
+      <Column Name="Amount" Type="System.Decimal" DbType="Decimal(18,4)" CanBeNull="true" />
+      <Column Name="Basic" Type="System.Decimal" DbType="Decimal(18,4)" CanBeNull="true" />
+      <Column Name="OT_Rate" Type="System.Decimal" DbType="Decimal(24,8)" CanBeNull="true" />
+      <Column Name="LeaveRuleID" Type="System.String" DbType="VarChar(10)" CanBeNull="true" />
+      <Column Name="AttendancePaymentName" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="UnitID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ShieftID" Type="System.Int16" DbType="SmallInt" CanBeNull="true" />
+      <Column Name="ShieftName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="SStartTime" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="SEndTime" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="WorkingHour" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Line_Info" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.EOT_Hour_View" Member="EOT_Hour_Views">
+    <Type Name="EOT_Hour_View">
+      <Column Name="DisplayEmployeeCode" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="EmployeeCode" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="PunchCardNo" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="EmployeeName" Type="System.String" DbType="VarChar(8000)" CanBeNull="true" />
+      <Column Name="Department" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="[Section Info]" Member="Section_Info" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="[Staff Category]" Member="Staff_Category" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="EmployeeState" Type="System.String" DbType="VarChar(15)" CanBeNull="true" />
+      <Column Name="EmployeeStatus" Type="System.String" DbType="VarChar(15)" CanBeNull="true" />
+      <Column Name="InTime" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="OutTime" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="PunchDate" Type="System.String" DbType="VarChar(10)" CanBeNull="true" />
+      <Column Name="Day" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="EOT_hour" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Amount" Type="System.Decimal" DbType="Decimal(18,4)" CanBeNull="true" />
+      <Column Name="Unit" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="UnitID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.OT_PaymentSheet_View" Member="OT_PaymentSheet_Views">
+    <Type Name="OT_PaymentSheet_View">
+      <Column Name="EmployeeCode" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="DisplayEmployeeCode" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="EmployeeName" Type="System.String" DbType="VarChar(8000)" CanBeNull="true" />
+      <Column Name="Designation" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Department" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Total_OTMinute" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Total_OTHour" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="OTMinute" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Total_OTMinuteBuf" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Total_OTHourBuf" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="OTMinuteBuf" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="[Section Info]" Member="Section_Info" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Basic" Type="System.Decimal" DbType="Decimal(18,4)" CanBeNull="true" />
+      <Column Name="Y" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="M" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="OT_Rate_P_H" Type="System.Decimal" DbType="Decimal(24,8)" CanBeNull="true" />
+      <Column Name="PunchCardNo" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="Total_Meal" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="MonthName" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="TotalAmount" Type="System.Decimal" DbType="Decimal(38,11)" CanBeNull="true" />
+      <Column Name="TotalAmountBuf" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Break_hour_amt" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="PayableWithoutMeal" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Unit" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="UnitID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="UnitID_OT" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="[Staff Category]" Member="Staff_Category" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.DateOfMonth" Member="DateOfMonths">
+    <Type Name="DateOfMonth">
+      <Column Name="DOM" Type="System.DateTime" DbType="DateTime NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="MonthName" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.InOut_Info_Tab" Member="InOut_Info_Tabs">
+    <Type Name="InOut_Info_Tab">
+      <Column Name="sl" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="CardNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="PunchTime" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Remarks" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="UnitID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="UserID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Employee_PIMS_Leaved_View_Murad" Member="Employee_PIMS_Leaved_View_Murads">
+    <Type Name="Employee_PIMS_Leaved_View_Murad">
+      <Column Name="Unit" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="EmployeeCode" Type="System.String" DbType="VarChar(20) NOT NULL" CanBeNull="false" />
+      <Column Name="DisplayEmployeeCode" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="EmployeeName" Type="System.String" DbType="VarChar(8000)" CanBeNull="true" />
+      <Column Name="Department" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="DOJ" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Designation" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="TransactionDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LeaveType" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="FromDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ToDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LeaveDays" Type="System.Decimal" DbType="Decimal(18,2)" CanBeNull="true" />
+      <Column Name="Approved" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Meal_Info_Tab" Member="Meal_Info_Tabs">
+    <Type Name="Meal_Info_Tab">
+      <Column Name="MSL" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="EmployeeCode" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="MealOfMonth" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Total_Meal" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="MealType" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BreakHour" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Remarks" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="InsertUser" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="InsertDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="UpdateUser" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="UpdateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="UnitID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.EOT_SummarySection_View" Member="EOT_SummarySection_Views">
+    <Type Name="EOT_SummarySection_View">
+      <Column Name="Department" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="[Section Info]" Member="Section_Info" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Total_OTMinute" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Total_OTHourBuf" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="OTMinuteBuf" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Basic" Type="System.Decimal" DbType="Decimal(38,4)" CanBeNull="true" />
+      <Column Name="Y" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="M" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TotalMeal" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TotalAmount" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="BreakAmt" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="PayableWithoutMeal" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="UnitID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Unit" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="UnitID_OT" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.TestTab" Member="TestTabs">
+    <Type Name="TestTab">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="LeaveDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="TotalLeave" Type="System.String" DbType="NChar(10)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.InOut_OT_Tab" Member="InOut_OT_Tabs">
+    <Type Name="InOut_OT_Tab">
+      <Column Name="ISL" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="EmployeeCode" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="PunchDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="InTime" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="OutTime" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="OTHour" Type="System.DateTime" DbType="DateTime" IsDbGenerated="true" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="Day" Type="System.Int32" DbType="Int" IsDbGenerated="true" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="Remarks" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="InsertType" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="Meal" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="BreakHour" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="InTimeBuffer" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="OutTimeBuffer" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="OTHourBuffer" Type="System.DateTime" DbType="DateTime" IsDbGenerated="true" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="MonthName" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="UnitID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="PunchCardNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="InsertUser" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="InsertDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="UpdateUser" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="UpdateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Remark_IT" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ShiftID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.EOT_Hour_Shieft_View" Member="EOT_Hour_Shieft_Views">
+    <Type Name="EOT_Hour_Shieft_View">
+      <Column Name="DisplayEmployeeCode" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="EmployeeCode" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="PunchCardNo" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="EmployeeName" Type="System.String" DbType="VarChar(8000)" CanBeNull="true" />
+      <Column Name="Department" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="[Section Info]" Member="Section_Info" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="[Staff Category]" Member="Staff_Category" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="EmployeeState" Type="System.String" DbType="VarChar(15)" CanBeNull="true" />
+      <Column Name="EmployeeStatus" Type="System.String" DbType="VarChar(15)" CanBeNull="true" />
+      <Column Name="InTime" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="OutTime" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="PunchDate" Type="System.String" DbType="VarChar(10)" CanBeNull="true" />
+      <Column Name="Day" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="EOT_hour" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Amount" Type="System.Decimal" DbType="Decimal(18,4)" CanBeNull="true" />
+      <Column Name="Unit" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="UnitID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ShieftID" Type="System.Int16" DbType="SmallInt" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Employee_PIMS_Indication_View_Murad" Member="Employee_PIMS_Indication_View_Murads">
+    <Type Name="Employee_PIMS_Indication_View_Murad">
+      <Column Name="Unit" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="EmployeeCode" Type="System.String" DbType="VarChar(20) NOT NULL" CanBeNull="false" />
+      <Column Name="DisplayEmployeeCode" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="EmployeeName" Type="System.String" DbType="VarChar(8000)" CanBeNull="true" />
+      <Column Name="Department" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="DOJ" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Designation" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="WorkDate" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ApprovedPTime" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="PunchType" Type="System.String" DbType="VarChar(5) NOT NULL" CanBeNull="false" />
+      <Column Name="IsManual" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="ShiftID" Type="System.String" DbType="VarChar(20) NOT NULL" CanBeNull="false" />
+      <Column Name="ShiftType" Type="System.String" DbType="VarChar(20) NOT NULL" CanBeNull="false" />
+    </Type>
+  </Table>
+  <Table Name="dbo.PaymentSheetFreezeTab" Member="PaymentSheetFreezeTabs">
+    <Type Name="PaymentSheetFreezeTab">
+      <Column Name="SL" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="EmployeeCode" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="DisplayEmployeeCode" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="EmployeeName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Department" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Designation" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Section_Info" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Y" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="M" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Total_OTHourBuf" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="OTMinuteBuf" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Basic" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="OT_Rate_P_H" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TotalAmountBuf" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Total_Meal" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="MealAmt" Type="System.Int32" DbType="Int" IsDbGenerated="true" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="BreakAmount" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="PayableWithoutMeal" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="PayableAmount" Type="System.Int32" DbType="Int" IsDbGenerated="true" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="InsertDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="UserName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="UnitID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="UnitID_OT" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Eligible_Pay" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="UnitChangeDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="InserUser" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="UnitID_OT_Back" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Remark_IT" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+</Database>

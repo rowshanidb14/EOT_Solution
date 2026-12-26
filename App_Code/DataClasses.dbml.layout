@@ -1,0 +1,163 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11.25, 8.5" name="DataClasses">
+  <DataContextMoniker Name="/DataClassesDataContext" />
+  <nestedChildShapes>
+    <classShape Id="1fb697b0-65ba-451a-b6e3-7ec22431134f" isExpanded="false" absoluteBounds="0.5, 4.875, 2, 0.45">
+      <DataClassMoniker Name="/DataClassesDataContext/EOT_Sheet_Monthly_View" />
+      <nestedChildShapes>
+        <elementListCompartment Id="35558af0-54ae-455f-848a-ea2915695a30" absoluteBounds="0.51500000000000012, 5.335, 1.9700000000000002, 8.1337483723958321" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="a2f6fa97-3865-49fc-81a7-4549ac0e5632" isExpanded="false" absoluteBounds="0.5, 2.75, 2, 0.45">
+      <DataClassMoniker Name="/DataClassesDataContext/UserPermission_Tab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="ea1b2ad0-41e6-4388-8bcd-d5b5d36dc9f6" absoluteBounds="0.51500000000000012, 3.21, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="6c696b87-455c-4052-a37c-59ad8871aa59" isExpanded="false" absoluteBounds="0.5, 2.125, 2, 0.45">
+      <DataClassMoniker Name="/DataClassesDataContext/UserLogin_Tab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="de388b3c-9249-421f-9f2b-7b6efdbdb01d" absoluteBounds="0.515, 2.585, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(1.5 : 2.575); (1.5 : 2.75)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClassesDataContext/UserLogin_Tab/UserLogin_Tab_UserPermission_Tab" />
+      <nodes>
+        <classShapeMoniker Id="6c696b87-455c-4052-a37c-59ad8871aa59" />
+        <classShapeMoniker Id="a2f6fa97-3865-49fc-81a7-4549ac0e5632" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="0701a2e9-08ae-43ce-b1af-2fa9be356c4d" isExpanded="false" absoluteBounds="0.5, 5.5, 2, 0.45">
+      <DataClassMoniker Name="/DataClassesDataContext/EOT_Summary_Dept_View" />
+      <nestedChildShapes>
+        <elementListCompartment Id="4c353b58-9e3e-4b84-9266-6657e79e0e43" absoluteBounds="0.51500000000000012, 5.96, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="c0ad2ad5-5684-4418-a697-c51033ec8c50" isExpanded="false" absoluteBounds="2.75, 1.5, 2, 0.45">
+      <DataClassMoniker Name="/DataClassesDataContext/EOT_BudgetMonthly_Tab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="b5d2c9ce-604f-4406-bb8d-76c4c5eaf4dd" absoluteBounds="2.765, 1.96, 1.9700000000000002, 1.7878011067708335" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="b9daf3b8-5cf7-4ddb-9269-281a12ce9b9d" isExpanded="false" absoluteBounds="0.5, 3.375, 2, 0.45">
+      <DataClassMoniker Name="/DataClassesDataContext/Lock_Transaction_Tab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="e5385f5a-46c0-4040-b39b-c3f84fb6a100" absoluteBounds="0.51500000000000012, 3.835, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="8f28c0a5-a828-4780-9c17-04908661a460" isExpanded="false" absoluteBounds="5.125, 2.75, 2, 0.45">
+      <DataClassMoniker Name="/DataClassesDataContext/EmployeeShieftHistory_Tab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="da727fbe-1943-438f-b395-64dfe81efb27" absoluteBounds="5.14, 3.21, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="1185ba7e-a01b-4413-8b8c-08e371ecc2d2" isExpanded="false" absoluteBounds="5.375, 4.875, 2, 0.45">
+      <DataClassMoniker Name="/DataClassesDataContext/Job_Card_View" />
+      <nestedChildShapes>
+        <elementListCompartment Id="99057649-9b03-4ff6-8f69-c82f45b9b8b5" absoluteBounds="5.39, 5.335, 1.9700000000000002, 4.672322591145833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="2f8321ff-17ed-4aa9-b0c3-516bd9d86077" isExpanded="false" absoluteBounds="5.625, 6.75, 2, 0.45">
+      <DataClassMoniker Name="/DataClassesDataContext/OT_Summary_Date_View" />
+      <nestedChildShapes>
+        <elementListCompartment Id="75a5965d-9e3b-4fb8-a279-174889f229f4" absoluteBounds="5.6400000000000006, 7.21, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="388af173-d982-464e-85c3-8148c0bf9284" isExpanded="false" absoluteBounds="5.75, 6.125, 2, 0.45">
+      <DataClassMoniker Name="/DataClassesDataContext/EOT_SummarySection_FreezeView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="1422c1cf-068d-45e3-851a-9c6838c7d44b" absoluteBounds="5.765, 6.5850000000000009, 1.9700000000000002, 2.7493082682291665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="fcb64c3b-8bff-4fee-a168-8be6f9c31b0c" isExpanded="false" absoluteBounds="5.625, 7.375, 2, 0.45">
+      <DataClassMoniker Name="/DataClassesDataContext/Shieft_Setup_Pending_View" />
+      <nestedChildShapes>
+        <elementListCompartment Id="6642ace7-2688-4e89-9a51-eb82e8c463cb" absoluteBounds="5.6400000000000006, 7.8350000000000009, 1.9700000000000002, 2.364705403645833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="173e65a6-b01f-412f-9f14-f5d88ab341e9" isExpanded="false" absoluteBounds="8.125, 2.75, 2, 0.45">
+      <DataClassMoniker Name="/DataClassesDataContext/EmployeeShieftDefine_Tab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="4b971f28-1222-493c-8ad4-a71638376705" absoluteBounds="8.14, 3.21, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="a439d0a8-d55a-41a3-81d1-5009fc082cd3" isExpanded="false" absoluteBounds="2.875, 6.25, 2, 0.45">
+      <DataClassMoniker Name="/DataClassesDataContext/EmployeePIMS_Salary_Deltex_View" />
+      <nestedChildShapes>
+        <elementListCompartment Id="17ae9904-5fe0-457c-a831-239ccbdb6d72" absoluteBounds="2.8899999999999997, 6.71, 1.9700000000000002, 7.556844075520833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="6c667370-7223-490f-87b4-cd104a8cb995" isExpanded="false" absoluteBounds="3, 4.875, 2, 0.45">
+      <DataClassMoniker Name="/DataClassesDataContext/EOT_Hour_View" />
+      <nestedChildShapes>
+        <elementListCompartment Id="6c81478e-cd64-4802-8cb3-1f346449d5a7" absoluteBounds="3.0149999999999997, 5.335, 1.9700000000000002, 3.518513997395833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="040536c1-aad3-4373-a148-c5418277aec2" isExpanded="false" absoluteBounds="2.875, 7, 2, 0.45">
+      <DataClassMoniker Name="/DataClassesDataContext/OT_PaymentSheet_View" />
+      <nestedChildShapes>
+        <elementListCompartment Id="f33d8f87-3d00-4683-b7bc-ec6a9414e654" absoluteBounds="2.8899999999999997, 7.46, 1.9700000000000002, 5.4415283203125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="97924b71-3220-4dc2-9d18-e7e3d3d452e4" isExpanded="false" absoluteBounds="0.5, 1.25, 2, 0.45">
+      <DataClassMoniker Name="/DataClassesDataContext/DateOfMonth" />
+      <nestedChildShapes>
+        <elementListCompartment Id="6beaec4b-2e0a-409a-a081-3eb301ca358b" absoluteBounds="0.51499999999999968, 1.71, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="528f65dd-9720-4515-966e-c38a34a557be" isExpanded="false" absoluteBounds="5.25, 1.625, 2, 0.45">
+      <DataClassMoniker Name="/DataClassesDataContext/InOut_Info_Tab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="2abfbac6-4f5e-47ad-96e7-a88f51526bda" absoluteBounds="5.265, 2.085, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="3d238f5f-0b7f-4d04-8f1c-2c7c8a99562a" isExpanded="false" absoluteBounds="8.875, 5.5, 2, 0.45">
+      <DataClassMoniker Name="/DataClassesDataContext/Employee_PIMS_Leaved_View_Murad" />
+      <nestedChildShapes>
+        <elementListCompartment Id="2007c777-8cd8-43ed-ab71-8596da9e0f6c" absoluteBounds="8.89, 5.96, 1.9700000000000002, 2.7493082682291665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="1083ec6d-9c73-451e-99f3-122477f290be" isExpanded="false" absoluteBounds="2.75, 2.125, 2, 0.45">
+      <DataClassMoniker Name="/DataClassesDataContext/Meal_Info_Tab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="12fb7be0-c9f9-4422-aad0-7bfcb3358e51" absoluteBounds="2.7649999999999997, 2.585, 1.9700000000000002, 2.5570068359375" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="48245c81-44aa-40a9-974e-f8c7b6c698b0" isExpanded="false" absoluteBounds="5.5, 5.5, 2, 0.45">
+      <DataClassMoniker Name="/DataClassesDataContext/EOT_SummarySection_View" />
+      <nestedChildShapes>
+        <elementListCompartment Id="74ea0cdc-2e00-43d6-9679-594b6a7a2157" absoluteBounds="5.515, 5.96, 1.9700000000000002, 3.1339111328125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="052baf64-6480-4ce6-9086-73b37b82dbc8" isExpanded="false" absoluteBounds="8.875, 4.875, 2, 0.45">
+      <DataClassMoniker Name="/DataClassesDataContext/TestTab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="19d898a5-39f1-4258-803c-5bcd56cbe91d" absoluteBounds="8.89, 5.335, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="0023c823-6d56-45cb-9abd-5b3d27fe5a87" isExpanded="false" absoluteBounds="8.125, 1.5, 2, 0.45">
+      <DataClassMoniker Name="/DataClassesDataContext/InOut_OT_Tab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="5fe92351-026c-444f-9a3a-1fb86c0ee83c" absoluteBounds="8.14, 1.96, 1.9700000000000002, 4.672322591145833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="ba7d28e1-3eae-4265-913d-a0c84e334bb5" isExpanded="false" absoluteBounds="3, 5.5, 2, 0.45">
+      <DataClassMoniker Name="/DataClassesDataContext/EOT_Hour_Shieft_View" />
+      <nestedChildShapes>
+        <elementListCompartment Id="61f079d5-aacb-4fbb-8d43-f993e8d4f219" absoluteBounds="3.0149999999999997, 5.96, 1.9700000000000002, 3.7108154296875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="a756e55f-f07a-4ad3-b09c-a2bcd9c102aa" isExpanded="false" absoluteBounds="9, 6.25, 2, 0.45">
+      <DataClassMoniker Name="/DataClassesDataContext/Employee_PIMS_Indication_View_Murad" />
+      <nestedChildShapes>
+        <elementListCompartment Id="3aa7c067-49bf-43d5-92db-8bb983cc5e24" absoluteBounds="9.015, 6.71, 1.9700000000000002, 2.7493082682291665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="3f1092ce-5735-49ba-be21-06853f9751b9" isExpanded="false" absoluteBounds="3, 3.25, 2, 0.45">
+      <DataClassMoniker Name="/DataClassesDataContext/PaymentSheetFreezeTab" />
+      <nestedChildShapes>
+        <elementListCompartment Id="df89178a-40aa-4b55-9ef2-60f269441ec0" absoluteBounds="3.0149999999999997, 3.71, 1.9700000000000002, 5.6338297526041661" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

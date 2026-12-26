@@ -1,0 +1,2 @@
+"data",
+"NODE ID: 1 Date Time: 2022/12/27 12:05:58 Card # 0009169522 Event Code 0 Event Name Illegal Card Shift Name Shift 1",
